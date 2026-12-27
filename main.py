@@ -1,4 +1,4 @@
-"""Share a memory of Mum through repeated listens to 'Both Sides, Now'."""
+"""Share a memory of Mum through repeated listens to Both Sides Now."""
 
 from pathlib import Path
 
