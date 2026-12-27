@@ -13,4 +13,4 @@ When the clouds verse comes around, I still sing her version.
 python main.py
 ```
 
-Entered on [make.fun](https://make.fun/bounty/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63?ref=7wjbgvzy).
+[Entered on make.fun](https://make.fun/bounty/u-mellow-orca-60-1687-the-song-on-repeat-in-your-a7b10a63?ref=7wjbgvzy)
